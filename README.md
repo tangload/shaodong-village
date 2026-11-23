@@ -21,6 +21,7 @@
 | 乡村振兴 | `zhenxing.html` | 当代篇章：媒体报道、人物、活动纪实与预告 |
 | 廿三湾徒步 | `tubu.html` | 四条徒步线路、路线图与实用信息 |
 | 溯溪玩水 | `xishui.html` | 永红涧亲子戏水攻略、玩水地图与安全须知 | 开发中
+| 云游邵东村 | `yunyou.html` | 720° 全景漫游：村口、祠福寺、廿三湾三处场景切换（首页「云游邵东村」入口） |
 | 意见反馈 | `feedback.html` | 反馈问卷二维码与直链，可单独分享 |
 
 ## 本地预览
@@ -39,7 +40,7 @@ python3 -m http.server 8123
 邵东村网页/
 ├── index.html / cunqing.html / gongcha.html / qinsheng.html
 ├── minjian.html / minjiandaohang.html / zhenxing.html
-├── tubu.html / xishui.html / feedback.html
+├── tubu.html / xishui.html / feedback.html / yunyou.html
 ├── assets/                 # 图片、地图、视频、二维码等资源
 ├── .nojekyll               # 关闭 GitHub Pages 的 Jekyll 处理
 ├── .github/workflows/deploy.yml  # 预留的自动部署配置（当前未启用）
